@@ -28,17 +28,10 @@ Content-Type: application/octet-stream
 {
     "status": 200,
     "data":{
-             Video(Streaming으로 할지는 상황 봐서 결정)
+             "Video in streaming response"
             }
 ```
 
-### 🤦 Access Failure (추후 보완)
-```json
-{
-    "status": 400,
-    "message": "Not found"
-}
-```
 
 ### 🤦 Internal Server Error
 ```json
